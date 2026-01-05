@@ -1,0 +1,113 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a1a;
+}
+
+.hero-section {
+    /* Menggunakan gambar dari Unsplash sebagai contoh sementara */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Overlay gelap agar teks putih terbaca */
+}
+
+/* Tipografi Mirip Referensi */
+.tracking-extreme {
+    letter-spacing: 15px;
+    margin: 10px 0;
+}
+
+.letter-spacing-5 {
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+}
+
+.line {
+    width: 200px;
+    height: 1px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+/* Navigasi */
+.navbar {
+    padding: 30px 0;
+    transition: all 0.4s;
+}
+
+.navbar.scrolled {
+    background: rgba(0,0,0,0.9);
+    padding: 15px 0;
+}
+
+.nav-link {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-left: 20px;
+}
+
+/* Efek Gambar Destinasi */
+.dest-img-container {
+    overflow: hidden;
+    height: 400px;
+}
+
+.dest-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.dest-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Indikator Scroll */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+/* Styling Tabel */
+.table thead th {
+    letter-spacing: 2px;
+    font-weight: 400;
+    border: none;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.btn-dark {
+    letter-spacing: 1px;
+    font-size: 0.7rem;
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+/* Responsivitas Tabel di Mobile */
+@media (max-width: 768px) {
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+}
